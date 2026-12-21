@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#110d12"><title>蝶 · NAEU 协会档案馆</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <aside class="sidebar">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">蝶</span><span><b>蝶</b><small>NAEU ASSOCIATION</small></span></a>
+    <div class="side-label">协会空间</div>
+    <nav>
+      <button class="nav-item active" data-page="home"><i>⌂</i> 封面 <span>01</span></button>
+      <button class="nav-item" data-page="activity"><i>◈</i> 活跃度档案 <span>02</span></button>
+      <button class="nav-item" data-page="rewards"><i>✳</i> 奖励与规则 <span>03</span></button>
+      <button class="nav-item" data-page="requests"><i>↗</i> 申请中心 <span>04</span></button>
+    </nav>
+    <div class="side-label personal-label">个人空间</div>
+    <nav><button class="nav-item" data-page="profile"><i>◎</i> 我的档案 <span>05</span></button></nav>
+    <div class="sidebar-bottom">
+      <div class="club-status"><span class="live-dot"></span><span>协会档案系统</span><b>ONLINE</b></div>
+      <button class="user-chip" id="user-chip"><span class="avatar" id="mini-avatar">蝶</span><span><b id="mini-name">访客</b><small id="mini-state">尚未登录</small></span><span class="chip-arrow">↗</span></button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div class="breadcrumb"><span>蝶 / NAEU</span><i>／</i><b id="page-name">协会档案馆</b></div>
+      <div class="top-actions"><span class="season-pill"><span class="live-dot"></span> SEASON ARCHIVE</span><button class="notice-trigger" id="notice-trigger">公告 <span class="notice-count">01</span> <b>⌄</b></button></div>
+      <section class="notice-popover" id="notice-popover"><div class="notice-kicker">OFFICIAL NOTICE · 001</div><h3>蝶协会网站正式启用</h3><p>欢迎来到蝶协会档案馆。这里将记录每一份活跃、每一次并肩，以及属于大家的奖励与荣誉。请各位成员完善个人档案，并留意每月奖励结算与申请规则。</p><small>协会 ID 133158 · 蝶 NAEU</small></section>
+    </header>
+
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <video class="hero-video" autoplay muted loop playsinline poster=""><source src="https://videotourl.com/videos/1797864051305-22d80adc-2f3c-4e04-a5c6-fe49b82c8449.mp4" type="video/mp4"></video>
+        <div class="hero-shade"></div><div class="hero-grid"></div>
+        <div class="hero-content"><div class="eyebrow"><span></span> NAEU ASSOCIATION · EST. 2026</div>
+          <div class="hero-title"><span>THE</span><h1>蝶</h1><em>KEEP THE RECORD.</em></div>
+          <p class="hero-copy">每一份热爱都值得被记录。<br>每一个仍然留下的人，都让这里成为了协会。</p>
+          <div class="hero-buttons"><button class="primary-btn" data-page="activity">查看协会档案 <span>↗</span></button><button class="ghost-btn" data-page="profile">进入个人空间</button></div>
+        </div>
+        <div class="hero-index"><span>01</span><i></i><span>04</span></div>
+        <div class="hero-foot"><span>IDENTITY · 133158</span><span>PLAY TOGETHER. STAY TOGETHER.</span></div>
+      </div>
+      <div class="welcome-row"><div><div class="section-kicker">A PLACE FOR EVERY MEMBER</div><h2>不止是数字，<span>也是我们。</span></h2></div><p>游戏可以有很多遗憾，但一起走过的时间不会被清零。<br>感谢每一位仍在蝶里的你。</p></div>
+      <div class="stats-grid">
+        <article class="stat-card"><span>协会总活跃度</span><strong id="home-total">0</strong><small>ALL-TIME ACTIVITY</small></article>
+        <article class="stat-card"><span>当前成员</span><strong id="home-members">0</strong><small>ACTIVE MEMBERS</small></article>
+        <article class="stat-card"><span>已退活跃度</span><strong id="home-retired">0</strong><small>ARCHIVED ACTIVITY</small></article>
+        <article class="stat-card accent-card"><span>协会编号</span><strong>133158</strong><small>BUTTERFLY · NAEU</small></article>
+      </div>
+    </section>
+
+    <section class="page" id="page-activity">
+      <div class="page-heading"><div><div class="section-kicker">ASSOCIATION RECORDS / 02</div><h1>活跃度档案</h1><p>记录每位成员的贡献。数据仅供查看，修改权限属于协会管理者。</p></div><div class="read-only">◉ 只读模式</div></div>
+      <div class="progress-panel"><div class="progress-top"><div><span class="section-kicker">TOTAL ASSOCIATION ACTIVITY</span><h2><strong id="activity-total">0</strong><small> / <span id="activity-goal">500,000</span></small></h2></div><div class="progress-percent" id="progress-percent">0.0%</div></div><div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div><div class="progress-bottom"><span>当前协会总活跃度</span><span id="next-goal">下一阶段：500,000</span></div></div>
+      <div class="table-toolbar"><div><h3>成员活跃度 <span id="member-count">0 MEMBERS</span></h3><p>每周一刷新周活跃度 · 已退成员计入历史总活跃度</p></div><input id="member-search" class="search-input" placeholder="搜索成员 ID / 名称…"></div>
+      <div class="table-wrap"><table><thead><tr><th>排名 / 成员</th><th>周活跃度</th><th>总活跃度</th><th>状态</th></tr></thead><tbody id="activity-body"></tbody></table></div>
+      <div class="table-note">* 周活跃度按自然周统计；退会成员的历史贡献保留在协会总活跃度中。</div>
+    </section>
+
+    <section class="page" id="page-rewards">
+      <div class="page-heading"><div><div class="section-kicker">REWARDS / 03</div><h1>奖励与规则</h1><p>让每一份投入都有迹可循。月度奖励以每月最后一日的数据为准。</p></div></div>
+      <div class="reward-feature"><div><div class="section-kicker">MONTHLY ACTIVITY AWARDS</div><h2>月度活跃度排名</h2><p>比较本月最后一日与上月最后一日的总活跃度差值，按增量排名，于次月 1 日发放。</p></div><div class="reward-stamp">蝶<span>·</span> AWARD</div></div>
+      <div class="reward-grid">
+        <article class="reward-card first"><div class="rank">01 / FIRST</div><div class="reward-amount">¥18<small>约折现</small></div><h3>第一名</h3><p>折现约 18 元<br>授予协会副会长职位</p><span class="medal">✳</span></article>
+        <article class="reward-card"><div class="rank">02 / SECOND</div><div class="reward-amount">¥9<small>约折现</small></div><h3>第二名</h3><p>折现约 9 元<br>授予协会副会长职位</p><span class="medal">✦</span></article>
+        <article class="reward-card"><div class="rank">03 / THIRD</div><div class="reward-amount">—<small>职位奖励</small></div><h3>第三名</h3><p>授予协会副会长职位</p><span class="medal">✧</span></article>
+      </div>
+      <div class="rules-grid"><article class="rule-card"><div class="section-kicker">SPECIAL REWARD / 01</div><h3>邀请成员奖励</h3><strong>¥27</strong><p>成功邀请 10 名新成员加入协会，可申请折现约 27 元。</p></article><article class="rule-card"><div class="section-kicker">SPECIAL EVENT / 02</div><h3>45 人特别活动</h3><strong>45 <small>MEMBERS</small></strong><p>协会人数达到 45 人时活动结束。该活动需要特别申请，经管理者审核后确认。</p></article></div>
+      <div class="notice-line"><b>结算说明</b><span>网站启用的第一个月，以成员总活跃度进行排名；之后均以当月总活跃度增量计算。奖励申请每人每项仅可提交一次。</span></div>
+    </section>
+
+    <section class="page" id="page-requests">
+      <div class="page-heading"><div><div class="section-kicker">REQUEST DESK / 04</div><h1>申请中心</h1><p>每项奖励或特别活动均需提交申请，避免重复申请与无效请求。</p></div></div>
+      <div class="request-layout"><div class="request-intro"><div class="section-kicker">ONE MEMBER · ONE REQUEST</div><h2>把你的努力<br><span>正式登记下来。</span></h2><p>申请提交后将进入管理员审核队列。每人每种申请只能提交一次，请确认信息准确。</p><div class="request-decoration">蝶</div></div>
+      <form class="request-form" id="request-form"><label>申请类型<select id="request-type"><option value="invite">邀请 10 名新成员奖励（¥27）</option><option value="45">45 人特别活动</option><option value="other">其他申请 / 说明</option></select></label><label>申请说明<textarea id="request-note" rows="5" placeholder="填写邀请成员 ID、相关证明或申请理由…"></textarea></label><button class="primary-btn" type="submit">提交申请 <span>↗</span></button><p class="form-hint">需要先登录。提交后不可重复提交同一类型申请。</p></form></div>
+      <div class="table-toolbar"><div><h3>我的申请记录</h3><p>查看申请状态与审核结果</p></div></div><div id="my-requests" class="empty-state">登录后显示你的申请记录。</div>
+    </section>
+
+    <section class="page" id="page-profile">
+      <div class="page-heading"><div><div class="section-kicker">MEMBER PROFILE / 05</div><h1>个人档案</h1><p>你的段位、牌子、称号与活跃记录，都在这里。</p></div><button class="outline-btn" id="auth-open">登录 / 注册</button></div>
+      <div id="profile-locked" class="locked-panel"><div class="lock-icon">⌑</div><h2>登录后查看个人档案</h2><p>使用第五人格 ID 与你创建的密码进入个人空间。</p><button class="primary-btn" id="locked-login">登录 / 注册 <span>↗</span></button></div>
+      <div id="profile-content" class="hidden">
+        <div class="profile-banner"><div class="profile-avatar" id="profile-avatar">蝶</div><div class="profile-identity"><div class="section-kicker">MEMBER IDENTITY</div><h2 id="profile-name">成员</h2><span id="profile-id">ID —</span></div><div class="profile-total"><small>总活跃度</small><strong id="profile-total">0</strong></div></div>
+        <div class="profile-grid">
+          <article class="profile-card"><div class="card-title">段位记录 <span>RANK RECORDS</span></div><div class="rank-fields"><label>求生者段位<input id="rank-survivor" placeholder="例如：六阶"></label><label>监管者段位<input id="rank-hunter" placeholder="例如：五阶"></label><label>五排段位<input id="rank-team" placeholder="例如：三阶"></label><label>历史最高求生<input id="rank-best-survivor" placeholder="历史最高"></label><label>历史最高监管<input id="rank-best-hunter" placeholder="历史最高"></label></div><button class="small-btn" id="save-ranks">保存段位</button></article>
+          <article class="profile-card"><div class="card-title">活跃记录 <span>ACTIVITY</span></div><div class="profile-metric"><span>本周活跃度</span><strong id="profile-week">0</strong></div><div class="profile-metric"><span>总活跃度</span><strong id="profile-total-small">0</strong></div><div class="profile-metric"><span>本月预计奖励</span><strong id="profile-reward">待结算</strong></div><p class="muted-note">周活跃度修改需由管理员审核或调整。</p></article>
+          <article class="profile-card wide"><div class="card-title">历史牌子 <span>BADGE ARCHIVE</span></div><div id="badge-list" class="badge-list"><span class="muted-note">暂无已通过的牌子。</span></div><div class="badge-submit"><input id="badge-character" placeholder="角色名称"><select id="badge-role"><option>求生者</option><option>监管者</option></select><select id="badge-grade"><option>S</option><option>A</option><option>B</option><option>C</option></select><input id="badge-image" type="url" placeholder="图片链接（可选）"><button class="small-btn" id="submit-badge">提交审核</button></div></article>
+          <article class="profile-card wide"><div class="card-title">个人装饰墙 <span>PERSONAL DISPLAY</span><span class="drag-hint">拖动标签进行排序</span></div><div class="decor-wall" id="decor-wall"><div class="decor-tag" draggable="true">✦ 蝶协会成员</div><div class="decor-tag" draggable="true">♡ 继续热爱</div><div class="decor-tag" draggable="true">NAEU</div></div><p class="muted-note">这里只改变你的个人展示，不影响协会公共页面。管理员授予的称号也会显示在这里。</p></article>
+        </div>
+        <div class="encouragement" id="encouragement"></div>
+      </div>
+    </section>
+
+    <section class="page" id="page-admin">
+      <div class="page-heading"><div><div class="section-kicker">RESTRICTED ACCESS / ADMIN</div><h1>管理后台</h1><p>成员资料、活跃度、牌子审核与称号管理。</p></div><div class="admin-tag">ADMIN ACCESS</div></div>
+      <div class="admin-grid"><article class="profile-card"><div class="card-title">成员管理 <span>MEMBER CONTROL</span></div><label class="admin-label">选择成员<select id="admin-member"></select></label><div class="rank-fields"><label>周活跃度<input id="admin-week" type="number"></label><label>总活跃度<input id="admin-total" type="number"></label><label>求生者段位<input id="admin-survivor"></label><label>监管者段位<input id="admin-hunter"></label><label>五排段位<input id="admin-team"></label><label>历史最高求生<input id="admin-best-survivor"></label><label>历史最高监管<input id="admin-best-hunter"></label></div><button class="small-btn" id="admin-save">保存成员资料</button><button class="danger-btn" id="admin-retire">标记退会并归档</button></article>
+      <article class="profile-card"><div class="card-title">授予称号 <span>GIVE A TITLE</span></div><label class="admin-label">成员<select id="title-member"></select></label><label class="admin-label">预设称号<select id="title-preset"><option>最能肝之人</option><option>协会吉祥物</option><option>话痨</option><option>有点太爱红蝶了</option><option>牢玩家</option><option>自定义</option></select></label><label class="admin-label">称号文字<input id="title-text" placeholder="输入称号文字"></label><label class="admin-label">图片链接（可选）<input id="title-image" placeholder="https://…"></label><button class="small-btn" id="give-title">授予称号</button></article>
+      <article class="profile-card wide"><div class="card-title">牌子审核 <span>BADGE REVIEW</span></div><div id="pending-badges" class="review-list">暂无待审核牌子。</div></article></div>
+      <div class="admin-table"><div class="card-title">成员排名与周活跃变化 <span>ADMIN VIEW</span></div><p class="muted-note">为保护成员账户安全，此处不展示任何人的密码。周活跃度明显变化的成员会高亮显示。</p><div class="table-wrap"><table><thead><tr><th>排名 / ID</th><th>周活跃度</th><th>总活跃度</th><th>变化提示</th></tr></thead><tbody id="admin-body"></tbody></table></div></div>
+    </section>
+    <footer class="footer"><span>蝶 · NAEU ASSOCIATION</span><span>133158 <i>✦</i> RECORDS WITH CARE</span></footer>
+  </main>
+
+  <div class="modal-backdrop" id="auth-modal"><div class="modal"><button class="modal-close" data-close>×</button><div class="section-kicker">MEMBER ACCESS</div><h2 id="auth-title">欢迎回来</h2><div class="auth-tabs"><button class="selected" data-auth="signin">SIGN IN</button><button data-auth="signup">SIGN UP</button></div><form id="auth-form"><label>第五人格 ID<input id="auth-id" autocomplete="username" required placeholder="输入你的游戏 ID"></label><label>密码<input id="auth-password" type="password" autocomplete="current-password" required minlength="8" placeholder="至少 8 位"></label><p class="form-hint" id="auth-hint">使用注册时创建的密码登录。</p><button class="primary-btn full-btn" type="submit">进入个人空间 <span>↗</span></button></form><p class="security-note">请勿使用其他网站正在使用的密码。</p></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body></html>
